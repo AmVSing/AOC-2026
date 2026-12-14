@@ -10,8 +10,10 @@ def total_distance(inp: str) -> int:
         prev_dist = dist[cur]
     return travelled
 
-with open("day2.txt", "r") as file:
-    instrs: str = file.read().strip()
-    res: int = total_distance(instrs)
 
-print(res)
+if __name__ == "__main__":
+    with open("day2.txt", "r") as file:
+        instrs: str = file.read().strip()
+        res: int = total_distance(instrs)
+
+    print(res)
